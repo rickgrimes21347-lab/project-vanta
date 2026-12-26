@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Project Vanta — a Windows workspace for PC performance, network diagnostics and local media.">
+<meta name="theme-color" content="#090e18">
+<title>Project Vanta — Your PC, in focus.</title>
+<style>
+:root{color-scheme:dark;--bg:#090e18;--panel:#111a29;--line:#253347;--text:#eef3fb;--muted:#a1b0c6;--accent:#69acff;--green:#73d8b1;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;font:15px/1.65 "Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text)}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:4px}button{font:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.13;letter-spacing:-.035em}p{color:var(--muted)}.wrap{width:min(calc(100% - 48px),var(--max));margin:auto}.header{position:sticky;top:0;z-index:5;background:rgba(9,14,24,.92);border-bottom:1px solid #ffffff0b;backdrop-filter:blur(18px)}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.025em;white-space:nowrap}.mark{width:37px;height:37px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#173b65,#102338);border:1px solid #345b89}.mark:before{content:"";width:21px;height:24px;clip-path:polygon(0 0,25% 0,50% 62%,75% 0,100% 0,50% 100%);background:linear-gradient(125deg,#a4d5ff,#347ff2)}.navlinks{display:flex;gap:25px;align-items:center;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:1px solid #354861;border-radius:10px;font-weight:650;transition:background .18s,transform .18s}.btn:hover{transform:translateY(-2px);background:#253851}.btn.primary{background:#77b7ff;border-color:#77b7ff;color:#081526}.btn.primary:hover{background:#a2cdff}.hero{position:relative;overflow:hidden;padding:100px 0 75px;background:radial-gradient(ellipse at 70% 22%,#153d731f 0,transparent 58%),radial-gradient(ellipse at 22% 12%,#2466af16 0,transparent 48%)}.hero .wrap{display:grid;grid-template-columns:0.9fr 1.1fr;gap:42px;align-items:center}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--accent);font-weight:650;font-size:13px;margin:0 0 20px}.dot{width:8px;height:8px;display:inline-block;background:var(--green);border-radius:50%;box-shadow:0 0 16px #73d8b155}.hero h1{font-size:clamp(43px,6.1vw,76px);letter-spacing:-.064em;max-width:660px}.hero h1 span{display:block;color:#86bfff}.lead{font-size:17px;line-height:1.7;max-width:510px;margin-top:22px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.small{font-size:12px;color:#8e9eb5;margin-top:14px}
+.preview{margin-right:-35px;position:relative;border-radius:17px;background:#0e1521;border:1px solid #334661;box-shadow:0 32px 85px #0008,0 0 65px #327cdb16;overflow:hidden}.windowbar{height:45px;padding:0 15px;display:flex;align-items:center;justify-content:space-between;background:#151f2f;border-bottom:1px solid #253347;font-size:11px;font-weight:650}.controls{display:flex;gap:8px;color:#8ca1bc}.controls i{display:block;width:9px;height:9px;border-radius:50%;background:#40526a}.mockbody{display:grid;grid-template-columns:137px 1fr;min-height:340px}.rail{background:#101a29;padding:13px 10px;border-right:1px solid #253347;font-size:11px;color:#a6b6cd}.rail div{padding:9px 10px;margin-bottom:3px;border-radius:7px}.rail .selected{background:#1b3658;color:#a4d2ff}.content{padding:18px 16px 16px;min-width:0}.mockcaption{font-size:10px;color:#9eafc6}.mocktitle{font-size:20px;font-weight:700;margin-bottom:13px;letter-spacing:-.02em}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.metric{border:1px solid #26364d;border-radius:9px;background:#152133;padding:11px 9px;min-width:0}.metric small{display:block;font-size:10px;color:#a1b0c6}.metric strong{font-size:22px;letter-spacing:-.055em;white-space:nowrap}.meter{height:4px;background:#253750;border-radius:9px;margin-top:8px;overflow:hidden}.meter span{display:block;background:#70b1ff;height:100%;border-radius:8px}.network{border:1px solid #26364d;border-radius:9px;background:#152133;margin-top:9px;padding:11px}.nethead{display:flex;justify-content:space-between;align-items:center;font-size:11px;gap:8px}.nethead span{color:var(--green)}.chart{height:70px;display:flex;align-items:end;gap:4px;margin-top:9px;padding-bottom:5px;border-bottom:1px solid #35465e}.chart i{flex:1;background:linear-gradient(#6ab0ff90,#386bb029);height:var(--h);border-radius:3px 3px 0 0}.previewnote{margin:13px 0 0;text-align:right;font-size:12px;color:#8d9cb3}
+.strip{border-top:1px solid #1e2a3c;border-bottom:1px solid #1e2a3c;background:#0d1522}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:21px 0;gap:18px}.strip-item{font-size:13px;color:#a1b0c6}.strip-item b{display:block;color:#e4edf9;font-size:15px;margin-bottom:2px}.section{padding:75px 0}.section h2{font-size:clamp(30px,4.4vw,47px);max-width:760px}.intro{margin-top:12px;max-width:690px;font-size:16px}.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:32px}.feature{padding:25px;border:1px solid #253447;background:linear-gradient(150deg,#141f2e,#101722);border-radius:16px;min-height:190px}.icon{width:40px;height:40px;display:grid;place-items:center;background:#1a3352;border:1px solid #34597e;color:#a0caff;border-radius:10px;margin-bottom:21px;font-size:22px;font-weight:700}.feature h3{font-size:20px;margin-bottom:9px}.feature p{font-size:14px;line-height:1.65}.section.alt{background:#0d1521;border-top:1px solid #1d2b3c;border-bottom:1px solid #1d2b3c}.road{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}.road article{padding:23px;background:#111b2b;border:1px solid #2a3a50;border-radius:14px}.tag{display:inline-flex;align-items:center;font-size:11px;font-weight:700;color:#9bbaff;padding:3px 9px;border:1px solid #37557a;border-radius:30px;background:#172c47;margin-bottom:12px}.road h3{font-size:23px}.road ul{color:var(--muted);margin:13px 0 0;padding-left:19px}.road li{margin:7px 0}.requirements{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.requirements dl{margin:0;display:grid;grid-template-columns:auto 1fr;border:1px solid #29384b;border-radius:13px;overflow:hidden}.requirements dt,.requirements dd{margin:0;padding:13px 16px;border-bottom:1px solid #263447}.requirements dt{color:#92a4bc}.requirements dd{background:#151f2e}.requirements dt:last-of-type,.requirements dd:last-of-type{border-bottom:0}.footer{border-top:1px solid #263447;padding:28px 0}.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.footer span{font-size:13px;color:#91a1b8}
+@media(max-width:980px){.hero .wrap{grid-template-columns:1fr;gap:35px}.preview{margin-right:0;max-width:690px}.hero{padding:70px 0 45px}.hero h1 span{display:inline}.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.nav{flex-wrap:wrap;min-height:auto;padding:12px 0;gap:9px}.navlinks{width:100%;gap:16px;justify-content:space-between;padding-top:5px}.navlinks a{font-size:13px}.nav>.btn{display:none}.brand{font-size:14px}.hero{padding:49px 0 38px}.hero h1{font-size:44px}.lead{font-size:15px}.mockbody{grid-template-columns:76px 1fr;min-height:280px}.rail{padding:6px 3px;font-size:9px}.rail div{padding:7px 4px;overflow:hidden;text-overflow:ellipsis}.content{padding:10px 8px}.metric{padding:7px 4px}.metric strong{font-size:16px}.metric small{font-size:9px}.mocktitle{font-size:16px}.nethead{font-size:10px}.strip .wrap{grid-template-columns:1fr;gap:12px}.features,.road,.requirements{grid-template-columns:1fr}.section{padding:49px 0}.feature{min-height:0;padding:20px}.road article{padding:18px}.requirements dt,.requirements dd{padding:11px;font-size:13px}.previewnote{text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="header">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="mark" aria-hidden="true"></span><span>PROJECT VANTA</span></a>
+    <div class="navlinks"><a href="#features">Features</a><a href="#roadmap">Roadmap</a><a href="#requirements">Requirements</a></div>
+    <a class="btn" href="#roadmap">What's next <span aria-hidden="true">→</span></a>
+  </nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Windows desktop workspace</div>
+        <h1>Your PC,<span> in focus.</span></h1>
+        <p class="lead">Project Vanta brings performance monitoring, network diagnostics and local media into one clean workspace.</p>
+        <div class="actions"><a class="btn primary" href="#features">Explore features <span aria-hidden="true">→</span></a><a class="btn" href="#roadmap">View roadmap</a></div>
+        <p class="small">Project presentation • The next release is in development.</p>
+      </div>
+      <div>
+        <div class="preview" aria-label="Illustrative dashboard concept, not live readings">
+          <div class="windowbar"><span>PROJECT VANTA &nbsp; / &nbsp; DASHBOARD</span><div class="controls" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          <div class="mockbody">
+            <aside class="rail" aria-hidden="true"><div class="selected">▦ &nbsp; Dashboard</div><div>◉ &nbsp; Performance</div><div>↗ &nbsp; Network</div><div>▶ &nbsp; Clips</div><div>◈ &nbsp; Browser</div><div>◇ &nbsp; Settings</div></aside>
+            <div class="content">
+              <div class="mockcaption">WORKSPACE</div>
+              <div class="mocktitle">System overview</div>
+              <div class="metrics">
+                <div class="metric"><small>CPU usage</small><strong>24%</strong><div class="meter"><span style="width:24%"></span></div></div>
+                <div class="metric"><small>GPU usage</small><strong>51%</strong><div class="meter"><span style="width:51%"></span></div></div>
+                <div class="metric"><small>Memory</small><strong>38%</strong><div class="meter"><span style="width:38%"></span></div></div>
+              </div>
+              <div class="network"><div class="nethead"><b>Network health</b><span>● Stable</span></div>
+                <div class="chart" aria-hidden="true">
+                  <i style="--h:39%"></i><i style="--h:31%"></i><i style="--h:44%"></i><i style="--h:35%"></i><i style="--h:50%"></i><i style="--h:42%"></i><i style="--h:32%"></i><i style="--h:37%"></i><i style="--h:47%"></i><i style="--h:36%"></i><i style="--h:29%"></i><i style="--h:36%"></i><i style="--h:39%"></i><i style="--h:33%"></i><i style="--h:40%"></i><i style="--h:36%"></i><i style="--h:28%"></i><i style="--h:38%"></i>
+                </div>
+                <div class="mockcaption" style="margin-top:8px">Ping &nbsp; 18 ms &nbsp; · &nbsp; Packet loss &nbsp; 0%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="previewnote">Interface concept • Illustrative data</div>
+      </div>
+    </div>
+  </section>
+  <div class="strip"><div class="wrap">
+    <div class="strip-item"><b>Performance</b>Understand your hardware</div>
+    <div class="strip-item"><b>Connectivity</b>Measure your connection</div>
+    <div class="strip-item"><b>Local media</b>Organize your own captures</div>
+  </div></div>
+  <section class="section" id="features">
+    <div class="wrap">
+      <h2>One workspace, less clutter.</h2>
+      <p class="intro">A collection of practical Windows tools, organized around everyday PC use.</p>
+      <div class="features">
+        <article class="feature"><div class="icon" aria-hidden="true">▥</div><h3>Performance</h3><p>Monitor CPU, GPU, memory and storage readings in a single view.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">⌁</div><h3>Network monitor</h3><p>Measure latency, reply variation and packet loss, with separate local and internet tests.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">▶</div><h3>Vanta Clips</h3><p>Browse locally saved screenshots and clips. Capture starts only when you enable it.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">◎</div><h3>Browser</h3><p>Search and browse in the workspace with local history for your account.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">▤</div><h3>Storage overview</h3><p>Find drive capacity and understand where space is being used.</p></article>
+        <article class="feature"><div class="icon" aria-hidden="true">◈</div><h3>System health</h3><p>Review Windows security status, installed drivers and recent application errors.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section alt" id="roadmap">
+    <div class="wrap">
+      <h2>The next release.</h2>
+      <p class="intro">Planned improvements for the next Project Vanta update. Features are not yet confirmed for release.</p>
+      <div class="road">
+        <article><span class="tag">In planning</span><h3>A refined interface</h3><ul><li>New Project Vanta visual identity</li><li>More themes and adjustable text size</li><li>Dedicated Updates page and new-version indicator</li></ul></article>
+        <article><span class="tag">In planning</span><h3>More useful PC tools</h3><ul><li>Improved connection diagnostics and before/after tests</li><li>Browser tabs and bookmarks</li><li>Better clip quality and media organization</li></ul></article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="requirements">
+    <div class="wrap requirements">
+      <div><h2>Built for Windows.</h2><p class="intro">The requirements below describe the current project architecture. Final availability and requirements will be confirmed for the next release.</p></div>
+      <dl><dt>Platform</dt><dd>64-bit Windows 10 / 11</dd><dt>Framework</dt><dd>.NET Framework 4.8</dd><dt>Browser</dt><dd>Microsoft Edge WebView2 Runtime</dd><dt>Release</dt><dd>Next version in development</dd></dl>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="#home"><span class="mark" aria-hidden="true"></span>PROJECT VANTA</a><span>Independent Windows utility project • 2026</span><a href="#home" class="small">Back to top ↑</a></div></footer>
+</body>
+</html>
