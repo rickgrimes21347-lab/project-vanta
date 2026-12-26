@@ -10,6 +10,7 @@
   <title>Project Vanta — Windows workspace</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pricing.css">
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -74,12 +75,24 @@
       <div id="release-list" class="release-list" aria-live="polite"><div class="empty-state"><span class="loader" aria-hidden="true"></span> Checking GitHub for releases…</div></div>
       <div class="release-footer"><button class="button small secondary" id="refresh-releases" type="button">Refresh releases</button><span>Availability follows the public GitHub repository.</span></div>
     </section>
-    <section class="features section" id="premium" aria-labelledby="premium-title">
-      <div class="section-head"><h2 id="premium-title">Pricing</h2><p>Choose your plan.</p></div>
-      <div class="features-grid">
-        <article class="feature"><span class="feature-icon" aria-hidden="true">▦</span><h3>Free</h3><p><strong>0 DKK</strong></p><p>Performance, network tools, Vanta Clips and themes.</p><a class="button secondary" href="#releases">Download</a></article>
-        <article class="feature"><span class="feature-icon" aria-hidden="true">★</span><h3>Premium</h3><p><strong>29 DKK</strong></p><p>Everything in Free, plus Premium features.</p><a class="button primary" href="https://buy.stripe.com/REPLACE_WITH_YOUR_LINK" target="_blank" rel="noopener noreferrer">Buy Premium</a></article>
+    <section class="section pricing" id="premium" aria-labelledby="premium-title">
+      <div class="pricing-head"><h2 id="premium-title">Simple pricing.</h2><p>Start for free. Upgrade when you want more.</p></div>
+      <div class="plans">
+        <article class="plan">
+          <h3>Free</h3><p class="plan-sub">The everyday essentials.</p>
+          <p class="price"><strong>0</strong> DKK</p>
+          <a class="button secondary plan-button" href="#releases">Download for Windows</a>
+          <ul><li>Performance monitoring</li><li>Network diagnostics</li><li>Vanta Clips</li><li>Six themes</li></ul>
+        </article>
+        <article class="plan featured">
+          <span class="plan-badge">Premium</span>
+          <h3>Premium</h3><p class="plan-sub">For people who want more.</p>
+          <p class="price"><strong>29</strong> DKK</p>
+          <a class="button primary plan-button" href="https://buy.stripe.com/REPLACE_WITH_YOUR_LINK" target="_blank" rel="noopener noreferrer">Get Premium</a>
+          <ul><li>Everything in Free</li><li>Premium features coming soon</li></ul>
+        </article>
       </div>
+      <p class="pricing-note">Payments are handled securely by Stripe.</p>
     </section>
     <section class="section requirements" id="requirements" aria-labelledby="requirements-title">
       <div><h2 id="requirements-title">Requirements</h2><p>Project Vanta is built for Windows.</p></div>
