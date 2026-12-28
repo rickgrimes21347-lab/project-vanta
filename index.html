@@ -3,30 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1019">
+  <meta name="theme-color" content="#100e16">
   <meta name="description" content="Project Vanta — performance, network diagnostics and local clips in one Windows workspace.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com https://jevyaslstibblwsurxuf.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none';">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Project Vanta — Windows workspace</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="pricing.css">
   <script defer src="app.js"></script>
 </head>
 <body>
   <header class="header">
     <nav class="wrap nav" aria-label="Main navigation">
       <a class="brand" href="#home"><span class="mark" aria-hidden="true">V</span><span>Project<span class="brand-accent"> Vanta</span></span></a>
-      <div class="navlinks"><a href="#features">Features</a><a href="#releases">Releases</a><a href="#premium">Pricing</a><a href="#requirements">Requirements</a></div>
+      <div class="navlinks"><a href="#features">Features</a><a href="#releases">Releases</a><a href="#requirements">Requirements</a><a href="#faq">FAQ</a></div>
       <button class="button secondary nav-account" id="account-open" type="button"><span class="person-icon" aria-hidden="true"></span><span id="account-label">Sign in</span></button>
     </nav>
   </header>
   <main class="wrap" id="home">
     <section class="hero">
       <div class="hero-copy">
-        <p class="platform"><span class="platform-icon" aria-hidden="true"></span> Windows desktop workspace</p>
+        <p class="platform"><span class="platform-icon" aria-hidden="true"></span> Windows desktop workspace · v3.5 design preview</p>
         <h1>One workspace.<br><span>More control.</span></h1>
-        <p class="intro">Monitor your PC, diagnose connection issues and keep your clips organized — without switching between apps.</p>
+        <p class="intro">Measure performance, troubleshoot connectivity, create local visual presets and organize captures in one Windows workspace.</p>
         <div class="hero-actions"><a class="button primary" href="https://github.com/rickgrimes21347-lab/project-vanta/releases" id="download-main">View downloads <span aria-hidden="true">↓</span></a><a class="button secondary" href="#features">Explore features</a></div>
         <p class="version-line" id="latest-status" role="status">Checking published releases…</p>
       </div>
@@ -35,15 +34,16 @@
           <div class="window-top"><span class="window-brand"><span class="mark mini" aria-hidden="true">V</span> Project Vanta</span><span class="window-controls" aria-hidden="true">− &nbsp; □ &nbsp; ×</span></div>
           <div class="window-body">
             <aside class="mock-rail" aria-hidden="true">
-              <div class="mock-search"><span class="search-icon"></span> Search tools</div>
-              <p>WORKSPACE</p>
+              
               <div class="mock-nav selected"><span>▦</span>Dashboard</div>
+              <div class="mock-nav"><span>◉</span>FPS Optimizer</div>
+              <div class="mock-nav"><span>⌁</span>Ping Optimizer</div>
+              <div class="mock-nav"><span>⊕</span>Crosshair Designer</div>
+              <div class="mock-nav"><span>◈</span>Colour Studio</div>
               <div class="mock-nav"><span>◫</span>Vanta Clips</div>
-              <div class="mock-nav"><span>◉</span>Performance</div>
-              <div class="mock-nav"><span>⌁</span>Network</div>
               <div class="mock-nav"><span>↻</span>Updates</div>
               <div class="mock-nav"><span>⚙</span>Settings</div>
-            </aside>
+            <div class="orb-preview" id="orb-preview"><div class="orb-halo"></div><div class="orb-ring"></div><div class="orb-ring ring-two"></div><div class="orb-core"></div></div></aside>
             <div class="mock-content">
               <div class="mock-head"><span>Overview</span><span class="green-dot">●</span></div>
               <div class="mock-stats">
@@ -55,16 +55,17 @@
             </div>
           </div>
         </div>
-        <p class="visual-caption">Interface preview · Example readings</p>
+        <p class="visual-caption">v3.5.0 interface concept · Example readings</p>
       </div>
     </section>
     <section class="features section" id="features" aria-labelledby="features-title">
-      <div class="section-head"><h2 id="features-title">Built for everyday PC use.</h2><p>Useful tools, in one place.</p></div>
+      <div class="section-head"><h2 id="features-title">Tools that work together.</h2><p>Useful tools, in one place.</p></div>
       <div class="features-grid">
-        <article class="feature"><span class="feature-icon" aria-hidden="true">▥</span><h3>Performance</h3><p>See CPU, GPU, memory and storage usage.</p></article>
-        <article class="feature"><span class="feature-icon" aria-hidden="true">⌁</span><h3>Network</h3><p>Measure ping, jitter and packet loss. Compare connection tests.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">▥</span><h3>FPS Optimizer</h3><p>Monitor hardware and reduce Vanta’s background resource use.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">⌁</span><h3>Ping Optimizer</h3><p>Measure ping, jitter and packet loss. Compare connection tests.</p></article>
         <article class="feature"><span class="feature-icon" aria-hidden="true">◫</span><h3>Vanta Clips</h3><p>Capture and organize screenshots and local replay clips.</p></article>
-        <article class="feature"><span class="feature-icon" aria-hidden="true">◈</span><h3>Appearance</h3><p>Personalize your workspace with six themes.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">◈</span><h3>Appearance</h3><p>Neon palettes, sound effects and responsive orbital artwork.</p></article>
+      <article class="feature"><span class="feature-icon" aria-hidden="true">⊕</span><h3>Crosshair Designer</h3><p>Explore 30 original marks and create saved designs in a local artwork preview.</p></article><article class="feature"><span class="feature-icon" aria-hidden="true">◐</span><h3>Colour Studio</h3><p>Compare 12 looks, edit colour settings and save local preview profiles.</p></article>
       </div>
     </section>
     <section class="section releases-section" id="releases" aria-labelledby="releases-title">
@@ -75,40 +76,20 @@
       <div id="release-list" class="release-list" aria-live="polite"><div class="empty-state"><span class="loader" aria-hidden="true"></span> Checking GitHub for releases…</div></div>
       <div class="release-footer"><button class="button small secondary" id="refresh-releases" type="button">Refresh releases</button><span>Availability follows the public GitHub repository.</span></div>
     </section>
-    <section class="section pricing" id="premium" aria-labelledby="premium-title">
-      <div class="pricing-head"><h2 id="premium-title">Simple pricing.</h2><p>Start for free. Upgrade when you want more.</p></div>
-      <div class="plans">
-        <article class="plan">
-          <h3>Free</h3><p class="plan-sub">The everyday essentials.</p>
-          <p class="price"><strong>0</strong> DKK</p>
-          <a class="button secondary plan-button" href="#releases">Download for Windows</a>
-          <ul><li>Performance and network monitors</li><li>Game Library, browser and display settings</li><li>30-second replay clips</li><li>2 themes</li></ul>
-        </article>
-        <article class="plan featured">
-          <span class="plan-badge">Premium</span>
-          <h3>Premium</h3><p class="plan-sub">For people who want more.</p>
-          <p class="price"><strong>29</strong> DKK / 30 days</p>
-          <a class="button primary plan-button" href="https://buy.stripe.com/eVqbJ2de18Sj3gr2t30gw02" target="_blank" rel="noopener noreferrer">Get Premium</a>
-          <ul><li>Everything in Free</li><li>120-second replay clips</li><li>All 6 themes</li><li>Hardware history and peaks</li><li>Detailed monitoring profile</li><li>Network session history</li></ul>
-        </article>
-      </div>
-      <div class="compare"><table><thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Premium</th></tr></thead><tbody>
-          <tr><th scope="row">Game Library</th><td class="yes">✓</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Network Monitor</th><td class="yes">✓</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Display Settings</th><td class="yes">✓</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Performance Monitor</th><td class="yes">✓</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Browser</th><td class="yes">✓</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Themes</th><td>2</td><td>All 6</td></tr>
-          <tr><th scope="row">Replay length</th><td>30 sec</td><td>120 sec</td></tr>
-          <tr><th scope="row">Hardware history and peaks</th><td class="no"><span aria-label="Not included">—</span></td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Detailed monitoring profile</th><td class="no"><span aria-label="Not included">—</span></td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Network session history</th><td class="no"><span aria-label="Not included">—</span></td><td class="yes">✓</td></tr>
-        </tbody></table></div>
-      <p class="pricing-note">Payments are handled securely by Stripe.</p>
-    </section>
     <section class="section requirements" id="requirements" aria-labelledby="requirements-title">
       <div><h2 id="requirements-title">Requirements</h2><p>Project Vanta is built for Windows.</p></div>
-      <dl><div><dt>Operating system</dt><dd>Windows 10 / 11 (64-bit)</dd></div><div><dt>Runtime</dt><dd>.NET Framework 4.8</dd></div><div><dt>Browser</dt><dd>WebView2 Runtime</dd></div></dl>
+      <dl><div><dt>Operating system</dt><dd>Windows 10 / 11 (64-bit)</dd></div><div><dt>Runtime</dt><dd>.NET Framework 4.8</dd></div></dl>
+    </section>
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-head"><div><h2 id="faq-title">Frequently asked questions</h2><p>Installation, updates and compatibility.</p></div></div>
+      <div class="faq-list">
+        <details><summary>How do I install Project Vanta?</summary><p>Open Releases and choose a published Windows build. Extract the entire archive to a folder, then follow the installation instructions included with that build. Keep the launcher and app executable together.</p></details>
+        <details><summary>Which Windows versions are supported?</summary><p>Project Vanta targets 64-bit Windows 10 and Windows 11 with .NET Framework 4.8. The v3.5 source preview removes the embedded browser and its WebView2 dependency. Earlier versions may still require it.</p></details>
+        <details><summary>How do I know if a newer version is available?</summary><p>The Releases section lists published GitHub releases. In the launcher, the Updates page checks for signed app updates. A version that has not been published will not appear as available.</p></details>
+        <details><summary>Does Vanta automatically improve my FPS or ping?</summary><p>Vanta measures hardware and connection health and helps diagnose issues. Results vary by PC and network. It does not guarantee better performance.</p></details>
+        <details><summary>Do the visual tools modify other applications?</summary><p>No. The two local studios are previews within Vanta. They do not overlay or change other applications.</p></details>
+        <details><summary>Where are my screenshots and clips stored?</summary><p>Captures are saved locally on your PC. You can open their location from Vanta Clips. Replay is optional and its actual duration depends on available memory and capture conditions.</p></details>
+      </div>
     </section>
   </main>
   <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="mark mini" aria-hidden="true">V</span> Project Vanta</a><span>Independent Windows utility project.</span><a class="text-link" href="https://github.com/rickgrimes21347-lab/project-vanta" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>

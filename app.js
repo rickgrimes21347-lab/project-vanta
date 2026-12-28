@@ -193,8 +193,7 @@ function showSession(profile, token, seconds) {
   const userName = typeof profile.username === 'string' ? profile.username.slice(0,30) : 'Cloud account';
   const suspended = profile.suspended_until && Date.parse(profile.suspended_until) > Date.now();
   if (suspended) throw new Error('This account is currently suspended.');
-  const claims = JSON.parse(atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
-  session = { token, id: claims.sub, email: claims.email || '', role: profile.role, expiresAt: Date.now() + seconds * 1000 };
+  session = { token, role: profile.role, expiresAt: Date.now() + seconds * 1000 };
   byId('account-label').textContent = 'Account';
   byId('login-view').hidden = true;
   byId('profile-view').hidden = false;
@@ -303,18 +302,16 @@ byId('refresh-releases').addEventListener('click', loadReleases);
 byId('admin-refresh').addEventListener('click', loadReleases);
 loadReleases();
 
-// Premium: man skal være logget ind, så betalingen kan kobles til kontoen
-const PAYMENT_LINK = 'https://buy.stripe.com/REPLACE_WITH_YOUR_LINK';
-byId('buy-premium').addEventListener('click', event => {
-  event.preventDefault();
-  if (!session || session.expiresAt <= Date.now()) {
-    if (session) clearSession();
-    byId('account-dialog').showModal();
-    status('login-status', 'Sign in first, then press Get Premium again.');
-    return;
-  }
-  const url = new URL(PAYMENT_LINK);
-  url.searchParams.set('client_reference_id', session.id);
-  if (session.email) url.searchParams.set('prefilled_email', session.email);
-  location.assign(url);
-});
+/* Local decorative pointer interaction, disabled with reduced motion. */
+(() => {
+  const orb = document.getElementById('orb-preview');
+  if (!orb || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const pieces = orb.querySelectorAll('.orb-halo,.orb-ring,.orb-core');
+  orb.addEventListener('pointermove', (e) => {
+    const rect = orb.getBoundingClientRect();
+    const x = (e.clientX-rect.left-rect.width/2)*.22;
+    const y = (e.clientY-rect.top-rect.height/2)*.22;
+    for (const piece of pieces) piece.style.translate = `calc(-50% + ${x}px) calc(-50% + ${y}px)`;
+  });
+  orb.addEventListener('pointerleave', () => { for (const piece of pieces) piece.style.translate = ''; });
+})();

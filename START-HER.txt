@@ -1,0 +1,7 @@
+PROJECT VANTA — WEBSITE DESIGN PREVIEW v4
+Separate informational edition. No billing code and no changes to the live website.
+Open index.html to preview the violet/pink design and interactive orb.
+The concept shows example values and the v3.5.0 source design; it is not a screenshot.
+Existing cloud login and authorized release-note management require an appropriate
+hosted origin, network access and existing Supabase tables/policies.
+The live release feed only lists actually published releases.
